@@ -6,7 +6,7 @@ app = FastAPI(title="Supply Chain API", version="1.0.0")
 
 # Dummy data
 inventory_data = {
-    "SKU-123": {"sku": "SKU-1234", "name": "Product A", "stock": 100, "warehouse": "Chennai"},
+    "SKU-123": {"sku": "SKU-12345", "name": "Product A", "stock": 100, "warehouse": "Chennai"},
     "SKU-456": {"sku": "SKU-456", "name": "Product B", "stock": 50, "warehouse": "Bangalore"}
 }
 
